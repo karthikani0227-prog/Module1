@@ -33,3 +33,4 @@ print("d:", d)
 
 
 ## Result
+Thus, the Python program to evaluate Boolean and arithmetic expressions using True and False was executed successfully.
